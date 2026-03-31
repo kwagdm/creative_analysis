@@ -3,3 +3,5 @@ requests
 python-dotenv
 facebook-business
 supabase
+streamlit
+google-generativeai
